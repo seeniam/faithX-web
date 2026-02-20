@@ -1,0 +1,7 @@
+project_id = "herferoyuksihtonzlyd"
+
+[functions.reflect-ai]
+verify_jwt = false
+
+[functions.prayer-ai]
+verify_jwt = false
